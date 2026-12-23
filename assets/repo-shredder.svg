@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="186" viewBox="0 0 388 186" fill="none" role="img" aria-label="cpp17-secure-shredder repository">
+  <defs>
+    <linearGradient id="rb1" x1="0" y1="0" x2="0" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1322"/>
+      <stop offset="100%" stop-color="#0A0F1B"/>
+    </linearGradient>
+    <clipPath id="rc1"><rect width="388" height="186" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#rc1)">
+    <rect width="388" height="186" fill="url(#rb1)"/>
+    <rect width="388" height="4" fill="#38BDF8"/>
+  </g>
+  <rect x="0.75" y="0.75" width="386.5" height="184.5" rx="14" stroke="#233044" stroke-width="1.5"/>
+  <text x="20" y="34" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="700">cpp17-secure-shredder &#8599;</text>
+  <text x="20" y="64" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">NIST 800-88 &amp; DoD 5220.22-M multi-pass</text>
+  <text x="20" y="84" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">file &amp; memory sanitizer library + CLI with</text>
+  <text x="20" y="104" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">RAII handles &amp; post-write verification.</text>
+  <g transform="translate(20, 134)">
+    <rect x="0" y="0" width="64" height="26" rx="6" fill="#162033" stroke="#28354D"/><text x="32" y="17" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">C++17</text>
+    <rect x="74" y="0" width="68" height="26" rx="6" fill="#162033" stroke="#28354D"/><text x="108" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">CMake</text>
+    <rect x="152" y="0" width="96" height="26" rx="6" fill="#162033" stroke="#28354D"/><text x="200" y="17" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Win32 / POSIX</text>
+    <rect x="258" y="0" width="90" height="26" rx="6" fill="#062E24" stroke="#065F46"/><text x="303" y="17" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">ASan + MSVC</text>
+  </g>
+</svg>
