@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://sooryakants.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-sooryakants.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Live Portfolio Website" />
+    <img src="https://img.shields.io/badge/sooryakants.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Live Portfolio Website" />
   </a>
   <a href="mailto:spsingh8477@gmail.com">
     <img src="https://img.shields.io/badge/spsingh8477%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email Soorykant Pratap Singh" />
