@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none" role="img" aria-label="Technical Arsenal Matrix">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0E1628"/>
+    </linearGradient>
+    <clipPath id="sclip">
+      <rect x="1" y="1" width="1198" height="328" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#sclip)">
+    <rect width="1200" height="330" fill="url(#sbg)"/>
+    <rect width="1200" height="3" fill="#38BDF8" fill-opacity="0.7"/>
+
+    <!-- Row 1: Languages -->
+    <g transform="translate(28, 26)">
+      <text x="0" y="20" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">01  LANGUAGES &amp; CORE</text>
+      <g transform="translate(240, 0)">
+        <rect x="0" y="0" width="118" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="59" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">C++11/14/17</text>
+        <rect x="128" y="0" width="122" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="189" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Visual C++</text>
+        <rect x="260" y="0" width="64" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="292" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">STL</text>
+        <rect x="334" y="0" width="64" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="366" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">SQL</text>
+        <rect x="408" y="0" width="150" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="483" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">OOP &amp; Design Patterns</text>
+        <rect x="568" y="0" width="84" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="610" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">DSA</text>
+        <rect x="662" y="0" width="136" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="730" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Move Semantics</text>
+        <rect x="808" y="0" width="92" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="854" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Git / SDLC</text>
+      </g>
+    </g>
+    <line x1="28" y1="72" x2="1172" y2="72" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Row 2: Desktop & Windows Internals -->
+    <g transform="translate(28, 86)">
+      <text x="0" y="20" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">02  DESKTOP &amp; WIN32</text>
+      <g transform="translate(240, 0)">
+        <rect x="0" y="0" width="132" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="66" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Qt 5/6 Widgets</text>
+        <rect x="142" y="0" width="150" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="217" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Qt Core / Network</text>
+        <rect x="302" y="0" width="128" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="366" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Qt Concurrent</text>
+        <rect x="440" y="0" width="112" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="496" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Qt Linguist</text>
+        <rect x="562" y="0" width="66" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="595" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">MFC</text>
+        <rect x="638" y="0" width="102" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="689" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Win32 API</text>
+        <rect x="750" y="0" width="150" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="825" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">COM Shell Extensions</text>
+      </g>
+    </g>
+    <line x1="28" y1="132" x2="1172" y2="132" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Row 3: Concurrency & Memory -->
+    <g transform="translate(28, 146)">
+      <text x="0" y="20" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">03  CONCURRENCY &amp; MEM</text>
+      <g transform="translate(240, 0)">
+        <rect x="0" y="0" width="108" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="54" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">std::thread</text>
+        <rect x="118" y="0" width="88" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="162" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">QThread</text>
+        <rect x="216" y="0" width="144" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="288" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Mutex &amp; std::atomic</text>
+        <rect x="370" y="0" width="166" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="453" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">RAII &amp; Smart Pointers</text>
+        <rect x="546" y="0" width="64" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="578" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">IPC</text>
+        <rect x="620" y="0" width="136" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="688" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Task Scheduler</text>
+        <rect x="766" y="0" width="134" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="833" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Remote AD Reg</text>
+      </g>
+    </g>
+    <line x1="28" y1="192" x2="1172" y2="192" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Row 4: Storage, Security & Cloud -->
+    <g transform="translate(28, 206)">
+      <text x="0" y="20" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">04  SECURITY &amp; CLOUD</text>
+      <g transform="translate(240, 0)">
+        <rect x="0" y="0" width="114" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="57" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Raw Disk I/O</text>
+        <rect x="124" y="0" width="108" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="178" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">NIST 800-88</text>
+        <rect x="242" y="0" width="126" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="305" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">DoD 5220.22-M</text>
+        <rect x="378" y="0" width="122" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="439" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">OpenSSL / AES</text>
+        <rect x="510" y="0" width="132" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="576" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">OAuth 2.0 PKCE</text>
+        <rect x="652" y="0" width="144" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="724" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">libcurl &amp; REST</text>
+        <rect x="806" y="0" width="94" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="853" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">i18n/l10n</text>
+      </g>
+    </g>
+    <line x1="28" y1="252" x2="1172" y2="252" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Row 5: Diagnostics & Tooling -->
+    <g transform="translate(28, 266)">
+      <text x="0" y="20" fill="#F472B6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">05  DIAGNOSTICS &amp; DB</text>
+      <g transform="translate(240, 0)">
+        <rect x="0" y="0" width="128" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="64" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">WinDbg (.dmp)</text>
+        <rect x="138" y="0" width="138" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="207" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">CRT Debug Heap</text>
+        <rect x="286" y="0" width="144" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="358" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">AddressSanitizer</text>
+        <rect x="440" y="0" width="112" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="496" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">MSVC / qmake</text>
+        <rect x="562" y="0" width="150" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="637" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">MariaDB / MySQL</text>
+        <rect x="722" y="0" width="178" height="30" rx="7" fill="#162033" stroke="#28354D"/><text x="811" y="19" text-anchor="middle" fill="#F1F5F9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Win • macOS • Linux</text>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="328" rx="14" stroke="#233044" stroke-width="1.5"/>
+</svg>
