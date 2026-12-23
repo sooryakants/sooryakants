@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Soorykant Pratap Singh — Senior Software Engineer (Modern C++17, VC++, Qt 5/6, Win32 API)" width="100%" />
+  <img src="assets/hero-banner.svg" alt="Soorykant Pratap Singh — Senior Software Engineer (Modern C++17, VC++, Qt 5/6, Win32 API)" width="100%" />
 </div>
 
 <br/>
