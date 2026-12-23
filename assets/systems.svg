@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="404" viewBox="0 0 1200 404" fill="none" role="img" aria-label="Flagship Commercial Systems Shipped by Soorykant Pratap Singh">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="0" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1322"/>
+      <stop offset="100%" stop-color="#0A0F1B"/>
+    </linearGradient>
+    <clipPath id="sys-clip">
+      <rect x="0" y="0" width="588" height="190" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card 1 (Top-Left): BitRaser File Erasure -->
+  <g transform="translate(0, 0)">
+    <g clip-path="url(#sys-clip)">
+      <rect width="588" height="190" fill="url(#cbg)"/>
+      <rect width="588" height="4" fill="#38BDF8"/>
+    </g>
+    <rect x="0.75" y="0.75" width="586.5" height="188.5" rx="14" stroke="#233044" stroke-width="1.5"/>
+
+    <text x="24" y="38" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">BitRaser File Erasure (v6.0)</text>
+    <rect x="424" y="19" width="140" height="24" rx="12" fill="#0F2942" stroke="#1E4976" stroke-width="1"/>
+    <text x="494" y="35" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">WINDOWS &amp; MACOS</text>
+
+    <text x="24" y="68" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Re-architected legacy VC++/MFC application into decoupled C++ service layers</text>
+    <text x="24" y="88" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">+ modular Qt Widgets UI with scheduled &amp; remote AD erasure, 7-language</text>
+    <text x="24" y="108" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Qt Linguist localization, and verified NIST 800-88 / DoD 5220.22-M wiping.</text>
+
+    <g transform="translate(24, 134)">
+      <rect x="0" y="0" width="64" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="32" y="17" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">C++17</text>
+      <rect x="74" y="0" width="56" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="102" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">VC++</text>
+      <rect x="140" y="0" width="96" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="188" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Qt Widgets</text>
+      <rect x="246" y="0" width="104" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="298" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Qt Linguist</text>
+      <rect x="360" y="0" width="80" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="400" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">OpenSSL</text>
+      <rect x="450" y="0" width="80" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="490" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">libcurl</text>
+    </g>
+  </g>
+
+  <!-- Card 2 (Top-Right): DriveCleanerEX -->
+  <g transform="translate(612, 0)">
+    <g clip-path="url(#sys-clip)">
+      <rect width="588" height="190" fill="url(#cbg)"/>
+      <rect width="588" height="4" fill="#6366F1"/>
+    </g>
+    <rect x="0.75" y="0.75" width="586.5" height="188.5" rx="14" stroke="#233044" stroke-width="1.5"/>
+
+    <text x="24" y="38" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">DriveCleanerEX (Japan Edition)</text>
+    <rect x="412" y="19" width="152" height="24" rx="12" fill="#1E1B4B" stroke="#3730A3" stroke-width="1"/>
+    <text x="488" y="35" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">WIN ENTERPRISE (JP)</text>
+
+    <text x="24" y="68" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Delivered volume wiping, full-drive sanitization, and Windows Explorer</text>
+    <text x="24" y="88" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">right-click quick-erase via a native COM Shell Extension DLL (IShellExtInit /</text>
+    <text x="24" y="108" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">IContextMenu), plus a localized bootable Japanese Windows environment.</text>
+
+    <g transform="translate(24, 134)">
+      <rect x="0" y="0" width="56" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="28" y="17" text-anchor="middle" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">VC++</text>
+      <rect x="66" y="0" width="90" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="111" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Win32 API</text>
+      <rect x="166" y="0" width="128" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="230" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">COM Shell DLL</text>
+      <rect x="304" y="0" width="112" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="360" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Raw Disk I/O</text>
+      <rect x="426" y="0" width="106" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="479" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">JP i18n/l10n</text>
+    </g>
+  </g>
+
+  <!-- Card 3 (Bottom-Left): Google Drive Eraser -->
+  <g transform="translate(0, 214)">
+    <g clip-path="url(#sys-clip)">
+      <rect width="588" height="190" fill="url(#cbg)"/>
+      <rect width="588" height="4" fill="#10B981"/>
+    </g>
+    <rect x="0.75" y="0.75" width="586.5" height="188.5" rx="14" stroke="#233044" stroke-width="1.5"/>
+
+    <text x="24" y="38" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Google Drive Eraser</text>
+    <rect x="424" y="19" width="140" height="24" rx="12" fill="#062E24" stroke="#065F46" stroke-width="1"/>
+    <text x="494" y="35" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">WINDOWS &amp; MACOS</text>
+
+    <text x="24" y="68" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Built secure cloud data wiping integrating OAuth 2.0 PKCE authentication</text>
+    <text x="24" y="88" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">(loopback HTTP listener) and Google Drive REST API with an async producer-</text>
+    <text x="24" y="108" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">consumer deletion pipeline &amp; exponential backoff for HTTP 429/503 limits.</text>
+
+    <g transform="translate(24, 134)">
+      <rect x="0" y="0" width="54" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="27" y="17" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">C++</text>
+      <rect x="64" y="0" width="98" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="113" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Qt Network</text>
+      <rect x="172" y="0" width="122" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="233" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">OAuth 2.0 PKCE</text>
+      <rect x="304" y="0" width="84" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="346" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">REST API</text>
+      <rect x="398" y="0" width="80" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="438" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">libcurl</text>
+    </g>
+  </g>
+
+  <!-- Card 4 (Bottom-Right): Hardware Diagnostics -->
+  <g transform="translate(612, 214)">
+    <g clip-path="url(#sys-clip)">
+      <rect width="588" height="190" fill="url(#cbg)"/>
+      <rect width="588" height="4" fill="#F59E0B"/>
+    </g>
+    <rect x="0.75" y="0.75" width="586.5" height="188.5" rx="14" stroke="#233044" stroke-width="1.5"/>
+
+    <text x="24" y="38" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Hardware Diagnostics (Mac)</text>
+    <rect x="424" y="19" width="140" height="24" rx="12" fill="#2D1D06" stroke="#78350F" stroke-width="1"/>
+    <text x="494" y="35" text-anchor="middle" fill="#FCD34D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">MACOS NATIVE</text>
+
+    <text x="24" y="68" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Developed a native macOS hardware diagnostics suite covering automated</text>
+    <text x="24" y="88" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">CPU, GPU, memory, battery, and internal subsystem testing &amp; troubleshooting,</text>
+    <text x="24" y="108" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">integrated seamlessly into cross-platform C++ / Qt desktop workflows.</text>
+
+    <g transform="translate(24, 134)">
+      <rect x="0" y="0" width="54" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="27" y="17" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">C++</text>
+      <rect x="64" y="0" width="68" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="98" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Qt 5/6</text>
+      <rect x="142" y="0" width="144" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="214" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">macOS Diagnostics</text>
+      <rect x="296" y="0" width="136" height="26" rx="6" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="364" y="17" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">System Testing</text>
+    </g>
+  </g>
+</svg>
