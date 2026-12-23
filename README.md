@@ -84,5 +84,5 @@
 ---
 
 <div align="center">
-  <sub><strong>Soorykant Pratap Singh</strong> · <a href="https://sooryakants.github.io/">Portfolio</a> · <a href="mailto:spsingh8477@gmail.com">spsingh8477@gmail.com</a></sub>
+  <sub><strong>Soorykant Pratap Singh</strong> · <a href="https://sooryakants.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/soorykant-pratap-singh-610925195">LinkedIn</a> · <a href="mailto:spsingh8477@gmail.com">spsingh8477@gmail.com</a></sub>
 </div>
