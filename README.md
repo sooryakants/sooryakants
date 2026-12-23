@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Soorykant Pratap Singh — Senior Software Engineer (C++17, VC++, Qt, Win32 API)" width="100%" />
+  <img src="assets/banner.svg" alt="Soorykant Pratap Singh — Senior Software Engineer (Modern C++17, VC++, Qt 5/6, Win32 API)" width="100%" />
 </div>
 
 <br/>
@@ -8,17 +8,19 @@
   <a href="mailto:spsingh8477@gmail.com">
     <img src="https://img.shields.io/badge/spsingh8477%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email Soorykant Pratap Singh" />
   </a>
-  <img src="https://img.shields.io/badge/4.3%2B_Years_Exp-0F172A?style=for-the-badge&logo=cplusplus&logoColor=34D399" alt="4.3+ Years Experience" />
+  <img src="https://img.shields.io/badge/4.3%2B_Years_Exp-0F172A?style=for-the-badge&logo=cplusplus&logoColor=34D399" alt="4.3+ Years Production Experience" />
   <img src="https://img.shields.io/badge/Gurugram%2C_India-0F172A?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM0RDM5OSI+PHBhdGggZD0iTTEyIDJDOC4xMyAyIDUgNS4xMyA1IDljMCA1LjI1IDcgMTMgNyAxM3M3LTcuNzUgNy0xM2MwLTMuODctMy4xMy03LTctN3ptMCA5LjVhMi41IDIuNSAwIDAgMSAwLTUgMi41IDIuNSAwIDAgMSAwIDV6Ii8+PC9zdmc+" alt="Gurugram, India" />
 </div>
 
 <br/>
 
-> **Senior C++ / VC++ & Qt Software Engineer** with **4.3+ years** of production experience architecting high-performance **Windows** and **macOS** desktop applications. Specialized in **Modern C++ (11/14/17)**, **Win32 API / MFC / COM internals**, **multithreaded raw disk I/O**, **secure data sanitization (NIST 800-88, DoD 5220.22-M)**, and **legacy MFC-to-Qt UI modernization**.
+<div align="center">
+  <strong>Senior C++ / VC++ &amp; Qt Software Engineer</strong> building high-throughput Windows &amp; macOS desktop software, low-level storage &amp; sanitization pipelines, COM Shell Extensions, and clean C++17 service architectures.
+</div>
 
----
+<br/>
 
-## Core Engineering Pillars
+### Core Engineering Pillars
 
 <div align="center">
   <img src="assets/pillars.svg" alt="Core Engineering Pillars: Modern C++, Windows Internals, Cross-Platform Qt UI, Diagnostics and Cloud APIs" width="100%" />
@@ -26,49 +28,42 @@
 
 ---
 
-## Engineering Impact & Architecture
+### Flagship Commercial Systems Shipped
 
-- **Legacy MFC → Qt Modernization:** Re-architected legacy **VC++ / MFC** modules (`v6.0` release) into modular **Qt Widgets** UI components by decoupling business logic into pure C++ service layers and localizing across **7 languages** via **Qt Linguist** (`.ts`/`.qm`).
-- **High-Throughput Multithreaded Disk I/O:** Engineered concurrent storage pipelines (`std::thread`, `QThread`, `Qt Concurrent`, mutex synchronization) with **OS write-buffer bypass** for direct raw storage access—maximizing erasure throughput while keeping desktop UI responsive.
-- **Windows Internals & Shell Extensions:** Delivered volume wiping, full-drive sanitization, **Windows Task Scheduler** automation, **Active Directory (AD)** remote erasure workflows, and a native **COM Shell Extension DLL** (`IShellExtInit` / `IContextMenu`) for Explorer right-click quick-erase.
-- **Security, Licensing & Cloud Pipelines:** Implemented **NIST 800-88** and **DoD 5220.22-M** compliant erasure with post-erasure verification, **OpenSSL / AES** encrypted license activation, and an asynchronous producer-consumer **OAuth 2.0 PKCE** cloud deletion engine with **HTTP 429/503** exponential backoff.
-- **Production Diagnostics & End-to-End Ownership:** Diagnosed and resolved memory leaks, race conditions, and field crash dumps using **WinDbg (`.dmp`)**, **AddressSanitizer (ASan)**, and **CRT Debug Heap**, owning design/code reviews, auto-updaters, custom enterprise builds, and root-cause triage.
+<div align="center">
+  <img src="assets/systems.svg" alt="Commercial Systems Shipped: BitRaser File Erasure, DriveCleanerEX Japan Edition, Google Drive Eraser, Hardware Diagnostics" width="100%" />
+</div>
 
----
+<details>
+<summary><strong>Architectural Deep-Dive: Production Engineering Highlights (Click to Expand)</strong></summary>
+<br/>
 
-## Flagship Commercial Systems Shipped
+- **Legacy MFC → Qt6 Modernization:** Re-architected tightly coupled **VC++ / MFC** modules (`v6.0` release) by isolating core business logic into pure **C++17 service layers** and building modular **Qt Widgets** UI components, localized across **7 languages** via **Qt Linguist** (`.ts`/`.qm`).
+- **Multithreaded Raw Disk I/O & Write-Buffer Bypass:** Architected concurrent background wiping pipelines (`std::thread`, `QThread`, `Qt Concurrent`, mutex synchronization) with **OS write-buffer bypass** for direct raw storage access—sustaining throughput while keeping the desktop UI responsive.
+- **Windows Internals & Enterprise Automation:** Engineered native **Win32 API** storage routines, **Windows Task Scheduler** automation, **Active Directory (AD)** remote registry erasure workflows, and a **COM Shell Extension DLL** (`IShellExtInit` / `IContextMenu`) for Windows Explorer right-click quick-erase.
+- **Security, Licensing & Resilient Cloud Pipelines:** Implemented **NIST 800-88** and **DoD 5220.22-M** sanitization with post-erasure verification, **OpenSSL / AES** encrypted license activation, auto-updaters, and an asynchronous producer-consumer **OAuth 2.0 PKCE** cloud deletion pipeline with **HTTP 429/503** exponential-backoff rate limiting.
+- **Crash Dump Forensics & Memory Safety:** Performed root-cause diagnostics on production crashes, race conditions, and memory leaks using **WinDbg (`.dmp`)**, **AddressSanitizer (ASan)**, and **CRT Debug Heap**, alongside design/code reviews and alpha/integration testing.
 
-| Product / Module | Platforms | Core Stack | Engineering Scope |
-| :--- | :--- | :--- | :--- |
-| **BitRaser File Erasure (v6.0)** | Windows, macOS | `C++17` `VC++` `Qt Widgets` `Qt Linguist` `OpenSSL` `libcurl` | Redesigned Qt Widgets UI, scheduled & remote AD erasure, 7-language localization, multithreaded NIST 800-88 / DoD 5220.22-M wiping & verification |
-| **DriveCleanerEX (Japan Edition)** | Windows | `VC++` `Win32 API` `COM Shell Extension` `i18n / l10n` | Full-drive & volume sanitization, Explorer context-menu COM DLL (`IShellExtInit` / `IContextMenu`), localized bootable Japanese Windows environment |
-| **Google Drive Eraser** | Windows, macOS | `C++` `Qt Network` `OAuth 2.0 (PKCE)` `REST API` `libcurl` | Loopback HTTP OAuth 2.0 PKCE flow, async producer-consumer deletion pipeline with exponential-backoff rate limiting (`HTTP 429/503`) |
-| **Hardware Diagnostics** | macOS | `C++` `Qt` `macOS Diagnostics` | Native hardware diagnostics suite covering CPU, GPU, memory, battery, and internal subsystem testing |
-
----
-
-## Technical Arsenal
-
-| Domain | Technologies & Standards |
-| :--- | :--- |
-| **Languages** | `C++11` · `C++14` · `C++17` · `VC++ (Visual C++)` · `STL` · `SQL` |
-| **Desktop & Windows Internals** | `Qt 5/6 (Widgets, Core, Network, Concurrent, SQL, Linguist)` · `MFC` · `Win32 API` · `COM` · `Shell Extensions` · `Task Scheduler` · `Remote Registry (AD)` |
-| **Concurrency & Memory** | `std::thread` · `QThread` · `std::atomic` · `Mutex` · `RAII` · `Smart Pointers` · `Move Semantics` · `IPC` · `Design Patterns` |
-| **Storage, Security & Cloud** | `Raw Disk I/O` · `NIST 800-88` · `DoD 5220.22-M` · `OpenSSL` · `AES` · `OAuth 2.0 (PKCE)` · `libcurl` · `REST APIs` · `JSON` · `i18n / l10n` |
-| **Diagnostics & Tooling** | `Visual Studio (MSVC)` · `Qt Creator (qmake)` · `WinDbg (.dmp)` · `AddressSanitizer (ASan)` · `CRT Debug Heap` · `Git` · `MariaDB` · `MySQL` |
+</details>
 
 ---
 
-## Experience & Education
+### Technical Arsenal & Toolchain
 
-- **Senior Software Engineer** — **Stellar Information Technology Pvt. Ltd.** *(Sep 2022 – Present · Gurugram, India)*
-  Engineering commercial cross-platform desktop data-sanitization and diagnostics products in Modern C++, VC++, MFC, Win32 API, COM, and Qt.
-- **Web Developer Intern** — **Codules Technology Pvt. Ltd.** *(Jun 2021 – Aug 2021 · Greater Noida, India)*
-  Built dynamic vehicle insurance web modules with Bootstrap, JavaScript, and MySQL; optimized relational schema & SQL policy search queries.
-- **B.Tech in Computer Science & Engineering** — **IIMT College of Engineering, Greater Noida** *(2018 – 2022 · CGPA: 7.10 / 10.0)*
+<div align="center">
+  <img src="assets/stack.svg" alt="Technical Arsenal: Languages, Desktop & Win32, Concurrency & Memory, Security & Cloud, Diagnostics & Databases" width="100%" />
+</div>
+
+---
+
+### Experience & Education
+
+<div align="center">
+  <img src="assets/timeline.svg" alt="Career and Education Timeline: Stellar Information Technology, Codules Technology, B.Tech CSE" width="100%" />
+</div>
 
 ---
 
 <div align="center">
-  <sub>Built with clean Markdown &amp; custom repo-hosted SVGs · Always happy to connect on <a href="mailto:spsingh8477@gmail.com">spsingh8477@gmail.com</a></sub>
+  <sub><strong>Soorykant Pratap Singh</strong> · Senior Software Engineer (C++17 · VC++ · Qt · Win32) · <a href="mailto:spsingh8477@gmail.com">spsingh8477@gmail.com</a></sub>
 </div>
