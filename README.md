@@ -5,6 +5,9 @@
 <br/>
 
 <div align="center">
+  <a href="https://sooryakants.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-sooryakants.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Live Portfolio Website" />
+  </a>
   <a href="mailto:spsingh8477@gmail.com">
     <img src="https://img.shields.io/badge/spsingh8477%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email Soorykant Pratap Singh" />
   </a>
@@ -24,6 +27,22 @@
 
 <div align="center">
   <img src="assets/pillars.svg" alt="Core Engineering Pillars: Modern C++, Windows Internals, Cross-Platform Qt UI, Diagnostics and Cloud APIs" width="100%" />
+</div>
+
+---
+
+### Open-Source C++17 Showcase
+
+<div align="center">
+  <a href="https://github.com/sooryakants/cpp17-secure-shredder">
+    <img src="assets/repo-shredder.svg" alt="cpp17-secure-shredder" width="32%" />
+  </a>
+  <a href="https://github.com/sooryakants/async-rate-limited-pipeline">
+    <img src="assets/repo-pipeline.svg" alt="async-rate-limited-pipeline" width="32%" />
+  </a>
+  <a href="https://github.com/sooryakants/win32-raii-shell-toolkit">
+    <img src="assets/repo-win32.svg" alt="win32-raii-shell-toolkit" width="32%" />
+  </a>
 </div>
 
 ---
@@ -65,5 +84,5 @@
 ---
 
 <div align="center">
-  <sub><strong>Soorykant Pratap Singh</strong> · Senior Software Engineer (C++17 · VC++ · Qt · Win32) · <a href="mailto:spsingh8477@gmail.com">spsingh8477@gmail.com</a></sub>
+  <sub><strong>Soorykant Pratap Singh</strong> · <a href="https://sooryakants.github.io/">Portfolio</a> · <a href="mailto:spsingh8477@gmail.com">spsingh8477@gmail.com</a></sub>
 </div>
