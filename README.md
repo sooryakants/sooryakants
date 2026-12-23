@@ -31,22 +31,6 @@
 
 ---
 
-### Open-Source C++17 Showcase
-
-<div align="center">
-  <a href="https://github.com/sooryakants/cpp17-secure-shredder">
-    <img src="assets/repo-shredder.svg" alt="cpp17-secure-shredder" width="32%" />
-  </a>
-  <a href="https://github.com/sooryakants/async-rate-limited-pipeline">
-    <img src="assets/repo-pipeline.svg" alt="async-rate-limited-pipeline" width="32%" />
-  </a>
-  <a href="https://github.com/sooryakants/win32-raii-shell-toolkit">
-    <img src="assets/repo-win32.svg" alt="win32-raii-shell-toolkit" width="32%" />
-  </a>
-</div>
-
----
-
 ### Flagship Commercial Systems Shipped
 
 <div align="center">
