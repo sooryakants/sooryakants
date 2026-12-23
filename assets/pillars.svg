@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" fill="none" role="img" aria-label="Core Engineering Pillars: Modern C++, Windows Internals, Cross-Platform Qt UI, Diagnostics and Cloud Security">
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="0" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <clipPath id="card-shape">
+      <rect x="1" y="1" width="280" height="288" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- CARD 1: Modern C++ & Concurrency -->
+  <g transform="translate(0, 0)">
+    <g clip-path="url(#card-shape)">
+      <rect x="1" y="1" width="280" height="288" fill="url(#card-bg)"/>
+      <rect x="0" y="0" width="282" height="5" fill="#38BDF8"/>
+    </g>
+    <rect x="1" y="1" width="280" height="288" rx="14" stroke="#243044" stroke-width="1.4"/>
+    <rect x="22" y="26" width="40" height="40" rx="10" fill="#0F2942" stroke="#1E4976" stroke-width="1"/>
+    <path d="M35 41 L30 46 L35 51 M49 41 L54 46 L49 51 M44 39 L40 53" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="22" y="94" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Modern C++ &amp; Concurrency</text>
+    <text x="22" y="116" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">SYSTEMS ARCHITECTURE</text>
+    <line x1="22" y1="130" x2="258" y2="130" stroke="#1E293B" stroke-width="1"/>
+
+    <circle cx="26" cy="153" r="2.5" fill="#38BDF8"/>
+    <text x="37" y="157" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">C++11/14/17, STL, RAII &amp; Move</text>
+    <circle cx="26" cy="179" r="2.5" fill="#38BDF8"/>
+    <text x="37" y="183" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">std::thread, QThread, std::atomic</text>
+    <circle cx="26" cy="205" r="2.5" fill="#38BDF8"/>
+    <text x="37" y="209" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Producer-Consumer Pipelines</text>
+    <circle cx="26" cy="231" r="2.5" fill="#38BDF8"/>
+    <text x="37" y="235" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">IPC &amp; Pure C++ Service Layers</text>
+
+    <text x="22" y="266" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">Zero-Leak &#8226; Thread-Safe Design</text>
+  </g>
+
+  <!-- CARD 2: Windows Internals & Storage -->
+  <g transform="translate(306, 0)">
+    <g clip-path="url(#card-shape)">
+      <rect x="1" y="1" width="280" height="288" fill="url(#card-bg)"/>
+      <rect x="0" y="0" width="282" height="5" fill="#6366F1"/>
+    </g>
+    <rect x="1" y="1" width="280" height="288" rx="14" stroke="#243044" stroke-width="1.4"/>
+    <rect x="22" y="26" width="40" height="40" rx="10" fill="#1E1B4B" stroke="#3730A3" stroke-width="1"/>
+    <rect x="31" y="36" width="22" height="20" rx="3" stroke="#818CF8" stroke-width="2"/>
+    <line x1="31" y1="46" x2="53" y2="46" stroke="#818CF8" stroke-width="1.6"/>
+    <line x1="42" y1="36" x2="42" y2="56" stroke="#818CF8" stroke-width="1.6"/>
+    <text x="22" y="94" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Windows Internals &amp; I/O</text>
+    <text x="22" y="116" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">LOW-LEVEL &amp; SECURITY</text>
+    <line x1="22" y1="130" x2="258" y2="130" stroke="#1E293B" stroke-width="1"/>
+
+    <circle cx="26" cy="153" r="2.5" fill="#818CF8"/>
+    <text x="37" y="157" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">VC++, Win32 API &amp; MFC</text>
+    <circle cx="26" cy="179" r="2.5" fill="#818CF8"/>
+    <text x="37" y="183" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">COM Shell Extension DLLs</text>
+    <circle cx="26" cy="205" r="2.5" fill="#818CF8"/>
+    <text x="37" y="209" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Raw Disk I/O &amp; Buffer Bypass</text>
+    <circle cx="26" cy="231" r="2.5" fill="#818CF8"/>
+    <text x="37" y="235" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">NIST 800-88 &amp; DoD 5220.22-M</text>
+
+    <text x="22" y="266" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">Task Scheduler &#8226; Remote AD</text>
+  </g>
+
+  <!-- CARD 3: Cross-Platform Qt UI -->
+  <g transform="translate(612, 0)">
+    <g clip-path="url(#card-shape)">
+      <rect x="1" y="1" width="280" height="288" fill="url(#card-bg)"/>
+      <rect x="0" y="0" width="282" height="5" fill="#10B981"/>
+    </g>
+    <rect x="1" y="1" width="280" height="288" rx="14" stroke="#243044" stroke-width="1.4"/>
+    <rect x="22" y="26" width="40" height="40" rx="10" fill="#062E24" stroke="#065F46" stroke-width="1"/>
+    <rect x="31" y="36" width="22" height="16" rx="2.5" stroke="#34D399" stroke-width="2"/>
+    <line x1="36" y1="56" x2="48" y2="56" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+    <text x="22" y="94" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Cross-Platform Qt UI</text>
+    <text x="22" y="116" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">WINDOWS &amp; MACOS APPS</text>
+    <line x1="22" y1="130" x2="258" y2="130" stroke="#1E293B" stroke-width="1"/>
+
+    <circle cx="26" cy="153" r="2.5" fill="#34D399"/>
+    <text x="37" y="157" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Qt 5/6 Widgets, Core, Network</text>
+    <circle cx="26" cy="179" r="2.5" fill="#34D399"/>
+    <text x="37" y="183" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Legacy MFC-to-Qt6 Migration</text>
+    <circle cx="26" cy="205" r="2.5" fill="#34D399"/>
+    <text x="37" y="209" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Qt Linguist (7-Lang i18n/l10n)</text>
+    <circle cx="26" cy="231" r="2.5" fill="#34D399"/>
+    <text x="37" y="235" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">macOS Hardware Diagnostics</text>
+
+    <text x="22" y="266" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">Decoupled UI &#8226; Responsive UX</text>
+  </g>
+
+  <!-- CARD 4: Diagnostics, Auth & Cloud -->
+  <g transform="translate(918, 0)">
+    <g clip-path="url(#card-shape)">
+      <rect x="1" y="1" width="280" height="288" fill="url(#card-bg)"/>
+      <rect x="0" y="0" width="282" height="5" fill="#F59E0B"/>
+    </g>
+    <rect x="1" y="1" width="280" height="288" rx="14" stroke="#243044" stroke-width="1.4"/>
+    <rect x="22" y="26" width="40" height="40" rx="10" fill="#2D1D06" stroke="#78350F" stroke-width="1"/>
+    <circle cx="42" cy="46" r="9" stroke="#FBBF24" stroke-width="2"/>
+    <path d="M42 37 V33 M42 59 V55 M33 46 H29 M55 46 H51" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+    <text x="22" y="94" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700">Diagnostics &amp; Cloud APIs</text>
+    <text x="22" y="116" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">RELIABILITY &amp; SECURITY</text>
+    <line x1="22" y1="130" x2="258" y2="130" stroke="#1E293B" stroke-width="1"/>
+
+    <circle cx="26" cy="153" r="2.5" fill="#FBBF24"/>
+    <text x="37" y="157" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">WinDbg (.dmp), ASan, CRT Heap</text>
+    <circle cx="26" cy="179" r="2.5" fill="#FBBF24"/>
+    <text x="37" y="183" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">OpenSSL / AES Licensing</text>
+    <circle cx="26" cy="205" r="2.5" fill="#FBBF24"/>
+    <text x="37" y="209" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">OAuth 2.0 PKCE + REST APIs</text>
+    <circle cx="26" cy="231" r="2.5" fill="#FBBF24"/>
+    <text x="37" y="235" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">libcurl + HTTP 429/503 Backoff</text>
+
+    <text x="22" y="266" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">End-to-End Release Ownership</text>
+  </g>
+</svg>
