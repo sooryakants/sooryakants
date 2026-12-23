@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Soorykant Pratap Singh - Senior Software Engineer (C++, VC++, Qt, Win32 API)">
+  <defs>
+    <!-- Canvas Background Gradient -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <!-- Subtle Accent Glows -->
+    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(35) scale(520 260)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 270) rotate(-20) scale(460 240)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Top Accent Line Gradient -->
+    <linearGradient id="top-bar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+
+    <!-- Subtle Engineering Grid Pattern -->
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+
+    <!-- Clip for Rounded Card -->
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="318" rx="16"/>
+    </clipPath>
+    <clipPath id="code-clip">
+      <rect x="0" y="0" width="348" height="248" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base Fill + Grid + Ambient Glows -->
+    <rect width="1200" height="320" fill="url(#bg-grad)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow-blue)"/>
+    <rect width="1200" height="320" fill="url(#glow-indigo)"/>
+
+    <!-- Top Accent Bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#top-bar)"/>
+
+    <!-- Left Column: Identity & Positioning -->
+    <g transform="translate(52, 42)">
+      <rect x="0" y="0" width="290" height="28" rx="14" fill="#0F2942" stroke="#1E4976" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4.5" fill="#10B981"/>
+      <text x="29" y="18.5" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4">SYSTEMS &amp; DESKTOP ARCHITECTURE</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="52" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.6">Soorykant Pratap Singh</text>
+
+    <!-- Role Headline -->
+    <text x="52" y="150" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600">Senior Software Engineer  &#8226;  Modern C++17 / VC++ / Qt / Win32 API</text>
+
+    <!-- Crisp Value Summary -->
+    <text x="52" y="188" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">4.3+ years engineering high-performance Windows &amp; macOS desktop systems,</text>
+    <text x="52" y="210" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">multithreaded raw disk I/O pipelines, COM extensions, and NIST 800-88 security utilities.</text>
+
+    <!-- Bottom Chips (Core Focus) -->
+    <g transform="translate(52, 244)">
+      <rect x="0" y="0" width="136" height="32" rx="8" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="68" y="20.5" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">C++11 / 14 / 17</text>
+
+      <rect x="148" y="0" width="112" height="32" rx="8" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="204" y="20.5" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">VC++ &amp; MFC</text>
+
+      <rect x="272" y="0" width="138" height="32" rx="8" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="341" y="20.5" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Qt 5/6 Widgets</text>
+
+      <rect x="422" y="0" width="128" height="32" rx="8" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="486" y="20.5" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Win32 &amp; COM</text>
+
+      <rect x="562" y="0" width="146" height="32" rx="8" fill="#162033" stroke="#28354D" stroke-width="1"/>
+      <text x="635" y="20.5" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Gurugram, India</text>
+    </g>
+
+    <!-- Right Column: Terminal / Systems Blueprint Card -->
+    <g transform="translate(800, 36)">
+      <g clip-path="url(#code-clip)">
+        <rect x="0" y="0" width="348" height="248" fill="#090D16"/>
+        <rect x="0" y="0" width="348" height="32" fill="#111827"/>
+        <line x1="0" y1="32" x2="348" y2="32" stroke="#1F2937" stroke-width="1"/>
+        <circle cx="18" cy="16" r="5" fill="#EF4444" fill-opacity="0.85"/>
+        <circle cx="34" cy="16" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+        <circle cx="50" cy="16" r="5" fill="#10B981" fill-opacity="0.85"/>
+        <text x="184" y="20" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">engineer_profile.hpp</text>
+
+        <!-- Clean C++17 Struct Representation with explicit x indentation -->
+        <text x="18" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <tspan fill="#C084FC">struct</tspan><tspan fill="#38BDF8"> SystemsEngineer</tspan><tspan fill="#94A3B8"> {</tspan>
+        </text>
+        <text x="32" y="78" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">// Commercial Desktop &amp; Storage</text>
+        <text x="32" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <tspan fill="#C084FC">static constexpr double</tspan><tspan fill="#E2E8F0"> yoe</tspan><tspan fill="#94A3B8"> = </tspan><tspan fill="#FBBF24">4.3</tspan><tspan fill="#94A3B8">;</tspan>
+        </text>
+        <text x="32" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <tspan fill="#38BDF8">const char</tspan><tspan fill="#94A3B8">* </tspan><tspan fill="#E2E8F0">os</tspan><tspan fill="#94A3B8"> = </tspan><tspan fill="#34D399">"Win / macOS"</tspan><tspan fill="#94A3B8">;</tspan>
+        </text>
+        <text x="32" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <tspan fill="#38BDF8">const char</tspan><tspan fill="#94A3B8">* </tspan><tspan fill="#E2E8F0">ui</tspan><tspan fill="#94A3B8"> = </tspan><tspan fill="#34D399">"Qt6 / MFC"</tspan><tspan fill="#94A3B8">;</tspan>
+        </text>
+        <text x="32" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <tspan fill="#38BDF8">const char</tspan><tspan fill="#94A3B8">* </tspan><tspan fill="#E2E8F0">sec</tspan><tspan fill="#94A3B8"> = </tspan><tspan fill="#34D399">"NIST / DoD"</tspan><tspan fill="#94A3B8">;</tspan>
+        </text>
+        <text x="32" y="180" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">// Profiling &amp; Reliability</text>
+        <text x="32" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <tspan fill="#38BDF8">const char</tspan><tspan fill="#94A3B8">* </tspan><tspan fill="#E2E8F0">dbg</tspan><tspan fill="#94A3B8"> = </tspan><tspan fill="#34D399">"WinDbg / ASan"</tspan><tspan fill="#94A3B8">;</tspan>
+        </text>
+        <text x="32" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+          <tspan fill="#38BDF8">bool</tspan><tspan fill="#E2E8F0"> raii_threadsafe</tspan><tspan fill="#94A3B8"> = </tspan><tspan fill="#FBBF24">true</tspan><tspan fill="#94A3B8">;</tspan>
+        </text>
+        <text x="18" y="238" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">};</text>
+      </g>
+      <rect x="0.6" y="0.6" width="346.8" height="246.8" rx="12" stroke="#243047" stroke-width="1.2"/>
+    </g>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="16" stroke="#233044" stroke-width="1.5"/>
+</svg>
